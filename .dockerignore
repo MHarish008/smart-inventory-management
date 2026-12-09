@@ -1,0 +1,20 @@
+# Build artifacts (recompiled cleanly inside Docker)
+cgi-bin/
+inventory_server
+inventory_server.exe
+*.o
+*.exe
+*.cgi
+
+# Temporary runtime/lock/session files
+data/.inventory.lock
+data/sessions.dat
+data/*.tmp*
+
+# Version control & editor metadata
+.git/
+.gitignore
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

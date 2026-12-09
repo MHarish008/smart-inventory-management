@@ -1,0 +1,18 @@
+# Compiled binaries (built automatically in Docker / Makefile)
+cgi-bin/
+inventory_server
+inventory_server.exe
+*.o
+*.exe
+*.cgi
+
+# Runtime lock & transient session files
+data/.inventory.lock
+data/sessions.dat
+data/*.tmp*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

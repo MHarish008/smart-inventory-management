@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: smart-inventory-system
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /health
+    autoDeploy: true
+    disk:
+      name: smart-inventory-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: INVENTORY_DATA_DIR
+        value: /var/data
